@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prabhat English Secondary School | Bhaktapur</title>
+<meta name="description" content="Prabhat English Secondary School — Mahakalisthan, Byasi-6, Bhaktapur. Quality education from primary to secondary level.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- POPUP NOTICE -->
+<div id="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-header">
+      <h3>📢 School Notices</h3>
+      <button class="popup-close" id="popup-close-x">✕</button>
+    </div>
+    <div class="popup-body" id="popup-notices">
+      <!-- Filled by notices.js -->
+    </div>
+    <div class="popup-footer">
+      <button id="popup-close-btn">I've seen these notices — Continue to site</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span>📍 Mahakalisthan, Byasi-6, Bhaktapur</span>
+      <span>📞 01-6610438 / 01-6617514</span>
+    </div>
+    <div class="topbar-right">
+      <a href="mailto:prabhatehss05@gmail.com">✉ prabhatehss05@gmail.com</a>
+      <span>Sun–Fri: 9 AM – 4 PM</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="Prabhat English Secondary School Logo" class="logo-img">
+        <div class="logo-text">
+          <h1>Prabhat English<br>Secondary School</h1>
+          <p>Mahakalisthan, Byasi-6, Bhaktapur</p>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#staff">Staff</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#admission" class="nav-admission">Apply Now</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about" class="mob-link">About</a>
+      <a href="#academics" class="mob-link">Academics</a>
+      <a href="#news" class="mob-link">News</a>
+      <a href="#staff" class="mob-link">Staff</a>
+      <a href="#gallery" class="mob-link">Gallery</a>
+      <a href="#contact" class="mob-link">Contact</a>
+      <a href="#admission" class="mob-link mob-cta">Apply Now</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">⭐ Estd. 2038 B.S. · "Education is the Key of Success"</div>
+        <h2>Empowering Minds,<br>Building <span>Bright Futures</span></h2>
+        <p class="hero-sub">Prabhat English Secondary School is a community institution dedicated to quality, character-driven education from primary through secondary level in the heart of Bhaktapur.</p>
+        <div class="hero-btns">
+          <a href="#admission" class="btn-hero-primary">Apply for Admission</a>
+          <a href="#academics" class="btn-hero-outline">Explore Curriculum</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><div class="num">500+</div><div class="lbl">Students Enrolled</div></div>
+          <div class="stat-item"><div class="num">30+</div><div class="lbl">Dedicated Teachers</div></div>
+          <div class="stat-item"><div class="num">Gr. 1–10</div><div class="lbl">All Levels</div></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Quick Information</h3>
+        <div class="quick-info">
+          <div class="qi-item"><span class="qi-icon">📍</span><div><div class="qi-label">Address</div><div class="qi-text">Mahakalisthan, Byasi-6<br>Bhaktapur, Bagmati Province</div></div></div>
+          <div class="qi-item"><span class="qi-icon">📞</span><div><div class="qi-label">Phone</div><div class="qi-text">01-6610438 / 01-6617514</div></div></div>
+          <div class="qi-item"><span class="qi-icon">✉</span><div><div class="qi-label">Email</div><div class="qi-text">prabhatehss05@gmail.com</div></div></div>
+          <div class="qi-item"><span class="qi-icon">🕘</span><div><div class="qi-label">Office Hours</div><div class="qi-text">Sun – Fri: 9:00 AM – 4:00 PM</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="notice-ticker">
+  <div class="container">
+    <div class="ticker-inner">
+      <span class="ticker-label">📢 Notice</span>
+      <div class="ticker-track">
+        <div class="ticker-content" id="ticker-content">
+          <!-- Filled by notices.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Who We Are</div>
+      <h2 class="section-title">Vision, Mission & Values</h2>
+      <p class="section-desc">A community school rooted in Bhaktapur, committed to nurturing well-rounded, capable young citizens.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-pillar"><div class="pillar-icon">👁</div><h3>Our Vision</h3><p>To be a leading school in Bhaktapur where every child discovers their potential through curiosity, collaboration, and a love for lifelong learning.</p></div>
+      <div class="about-pillar"><div class="pillar-icon">🎯</div><h3>Our Mission</h3><p>Delivering inclusive, quality education in both English and Nepali mediums, preparing students academically and personally for a changing world.</p></div>
+      <div class="about-pillar"><div class="pillar-icon">💙</div><h3>Our Values</h3><p>Integrity, discipline, empathy, and community service are the pillars guiding every interaction between our students, teachers, and families.</p></div>
+      <div class="about-pillar"><div class="pillar-icon">🏆</div><h3>Our Achievements</h3><p>Consistent strong results in SEE examinations, active community engagement, and alumni serving with distinction across Nepal and abroad.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news" class="alt-bg">
+  <div class="container">
+    <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;">
+      <div>
+        <div class="section-label">Stay Informed</div>
+        <h2 class="section-title">News & Announcements</h2>
+      </div>
+      <a href="#" class="view-all-link">View all →</a>
+    </div>
+    <div class="news-grid" id="news-grid">
+      <!-- Filled by notices.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">What We Teach</div>
+      <h2 class="section-title">Academics & Curriculum</h2>
+      <p class="section-desc">A comprehensive curriculum covering all core and elective subjects from Grade 1 through Grade 10.</p>
+    </div>
+    <div class="subjects-grid">
+      <div class="subject-card"><span class="subject-icon">🔢</span><div><h3>Mathematics</h3><div class="grade-tag">Grades 1–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">🔬</span><div><h3>Science</h3><div class="grade-tag">Grades 1–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">📖</span><div><h3>English</h3><div class="grade-tag">Grades 1–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">🇳🇵</span><div><h3>Nepali</h3><div class="grade-tag">Grades 1–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">💻</span><div><h3>Computer Science</h3><div class="grade-tag">Grades 6–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">🗺</span><div><h3>Social Studies</h3><div class="grade-tag">Grades 1–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">🎨</span><div><h3>Art & Creative</h3><div class="grade-tag">Grades 1–8</div></div></div>
+      <div class="subject-card"><span class="subject-icon">⚽</span><div><h3>Health & PE</h3><div class="grade-tag">Grades 1–10</div></div></div>
+      <div class="subject-card"><span class="subject-icon">🧮</span><div><h3>Opt. Mathematics</h3><div class="grade-tag">Grades 9–10</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSION -->
+<section id="admission" class="admission-section">
+  <div class="container">
+    <div class="admission-inner">
+      <div class="admission-text">
+        <h2>Admission Form — 2025–26</h2>
+        <p>Download the official school admission form in PDF format. Fill it out and submit to the school office in person, or send a scanned copy to our email. Admission is open for Grades 1, 6, and 9.</p>
+      </div>
+      <div class="admission-actions">
+        <a href="downloads/admission-form.pdf" target="_blank" class="btn-preview">👁 Preview</a>
+        <a href="downloads/admission-form.pdf" download class="btn-download">⬇ Download PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF -->
+<section id="staff" class="alt-bg">
+  <div class="container">
+    <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;">
+      <div>
+        <div class="section-label">Meet Our Team</div>
+        <h2 class="section-title">Staff Directory</h2>
+      </div>
+      <a href="#" class="view-all-link">All staff →</a>
+    </div>
+    <div class="staff-grid" id="staff-grid">
+      <!-- Filled by staff.js -->
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-label">School Life</div>
+      <h2 class="section-title">Gallery & Events</h2>
+      <p class="section-desc">Glimpses of learning, celebration, and community at Prabhat.</p>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Filled by gallery.js -->
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="alt-bg">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Reach Us</div>
+      <h2 class="section-title">Contact & Location</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-items">
+        <div class="contact-item"><div class="contact-icon-wrap">📍</div><div><h4>Address</h4><p>Mahakalisthan, Byasi-6<br>Bhaktapur, Bagmati Province, Nepal</p></div></div>
+        <div class="contact-item"><div class="contact-icon-wrap">📞</div><div><h4>Phone</h4><p><a href="tel:016610438">01-6610438</a><br><a href="tel:016617514">01-6617514</a></p></div></div>
+        <div class="contact-item"><div class="contact-icon-wrap">✉</div><div><h4>Email</h4><p><a href="mailto:prabhatehss05@gmail.com">prabhatehss05@gmail.com</a></p></div></div>
+        <div class="contact-item"><div class="contact-icon-wrap">🕘</div><div><h4>Office Hours</h4><p>Sunday – Friday: 9:00 AM – 4:00 PM<br>Closed Saturdays & Public Holidays</p></div></div>
+      </div>
+      <div class="map-frame">
+        <div class="map-icon">🗺</div>
+        <p>Mahakalisthan, Byasi-6<br>Bhaktapur, Nepal</p>
+        <a href="https://maps.google.com/?q=Mahakalisthan+Byasi+Bhaktapur+Nepal" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/logo.png" alt="PESS Logo" class="logo-img" style="width:52px;height:52px;">
+          <div class="logo-text">
+            <h1 style="color:#fff;font-size:0.95rem;">Prabhat English<br>Secondary School</h1>
+          </div>
+        </div>
+        <p class="footer-desc">A community institution dedicated to quality, character-driven education in the heart of Bhaktapur. Estd. 2038 B.S.</p>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="#about">About Us</a></li><li><a href="#academics">Academics</a></li><li><a href="#news">News</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Academics</h4><ul><li><a href="#academics">Primary (Gr. 1–5)</a></li><li><a href="#academics">Lower Sec. (Gr. 6–8)</a></li><li><a href="#academics">Secondary (Gr. 9–10)</a></li><li><a href="#admission">Admission Form</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:016610438">01-6610438</a></li><li><a href="tel:016617514">01-6617514</a></li><li><a href="mailto:prabhatehss05@gmail.com">prabhatehss05@gmail.com</a></li><li>Byasi-6, Bhaktapur</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Prabhat English Secondary School, Bhaktapur. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- DATA FILES — edit these to update content -->
+<script src="js/notices.js"></script>
+<script src="js/staff.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
